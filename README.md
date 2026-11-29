@@ -86,3 +86,74 @@ I'm interested in technology, ambitious ideas, collaboration and building meanin
 *Building beyond boundaries.*
 
 </div>
+
+<div align="center">
+
+# GRAND TRENCH AUTO
+
+### OPEN-WORLD MULTIPLAYER GAME
+
+**Explore. Drive. Interact. Create your own story.**
+
+[PLAY THE GAME](https://grandtrenchauto6.com) · [SOURCE CODE](https://github.com/DdDob/grandtrenchauto)
+
+</div>
+
+---
+
+## THE PROJECT
+
+Grand Trench Auto is an open-world multiplayer game development project focused on creating an interactive environment where players can explore, drive vehicles, interact with the world and play together.
+
+The project brings together game systems, 3D environments, multiplayer functionality and mobile-friendly controls.
+
+## GAMEPLAY
+
+<div align="center">
+
+<img src="./assets/gta-gameplay.png" width="100%" alt="Grand Trench Auto gameplay"/>
+
+**Open-world gameplay and vehicle experience**
+
+<br/><br/>
+
+<img src="./assets/gta-main-menu.png" width="100%" alt="Grand Trench Auto main menu"/>
+
+**Main menu and character selection interface**
+
+</div>
+
+## KEY FEATURES
+
+- Open-world multiplayer environment
+- Vehicle driving and interaction
+- Character selection
+- Mobile-friendly gameplay controls
+- Interactive city environment
+- In-game map and navigation
+- Player progression and game systems
+
+## DEVELOPMENT
+
+**Founder & Developer:** Nico Vale
+
+**Project:** Grand Trench Auto
+
+**Status:** In active development
+
+**Platform:** Web-based game
+
+## LINKS
+
+- [Play Grand Trench Auto](https://grandtrenchauto6.com)
+- [GitHub Repository](https://github.com/DdDob/grandtrenchauto)
+
+---
+
+<div align="center">
+
+**BUILT BY NICO VALE**
+
+*Turning ideas into interactive worlds.*
+
+</div>
